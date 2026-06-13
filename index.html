@@ -8,6 +8,81 @@
     <meta name="keywords" content="تصليح طباخات, تصليح طباخ غاز, صيانة طباخات الغاز, تنظيف طباخات, فني تصليح طباخات, مصلح طباخات, تصليح أفران غاز الكويت, تصليح سيفتي">
     <meta name="location" content="Kuwait">
     
+    <!-- Google tag (gtag.js) - NEW CONVERSION TRACKING FOR REPAIR SERVICE -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10833517501"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-10833517501');
+    </script>
+    
+    <!-- Event snippet for نقرة صادرة إلى الخارج conversion -->
+    <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-10833517501/1cDDCNncsr4cEL236a0o',
+          'event_callback': callback
+      });
+      return false;
+    }
+    </script>
+    
+    <!-- Call & WhatsApp tracking with conversion support -->
+    <script>
+    function makePhoneCall(phoneNumber) {
+      var cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+        if (cleanNumber.startsWith('965')) {
+          cleanNumber = '+' + cleanNumber;
+        } else {
+          cleanNumber = '+965' + cleanNumber;
+        }
+      }
+      var telUrl = 'tel:' + cleanNumber;
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(telUrl);
+      }
+      setTimeout(function() {
+        window.location.href = telUrl;
+      }, 100);
+      return false;
+    }
+
+    function trackWhatsAppClick(url) {
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(url);
+      }
+      setTimeout(function() {
+        window.open(url, '_blank');
+      }, 100);
+      return false;
+    }
+    
+    function openWhatsApp(phoneNumber) {
+      let cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+      if (!cleanNumber.startsWith('965') && !cleanNumber.startsWith('+')) {
+        cleanNumber = '965' + cleanNumber;
+      }
+      if (!cleanNumber.startsWith('+')) {
+        cleanNumber = '+' + cleanNumber;
+      }
+      const waUrl = `https://wa.me/${cleanNumber.replace('+', '')}?text=السلام عليكم، أحتاج فني تصليح طباخات وأفران غاز في الكويت`;
+      if (typeof gtag_report_conversion === 'function') {
+        gtag_report_conversion(waUrl);
+      }
+      setTimeout(function() {
+        window.open(waUrl, '_blank');
+      }, 100);
+      return false;
+    }
+    </script>
+
     <!-- Google Font & Font Awesome -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -423,7 +498,7 @@
             🔧 تصليح طباخات الكويت
             <span>فني متخصص - أفران غاز - تنظيف</span>
         </div>
-        <div class="phone-top" onclick="makeCall('65012565')">
+        <div class="phone-top" onclick="makePhoneCall('65012565')">
             <i class="fas fa-phone-alt"></i> 65012565
         </div>
     </nav>
@@ -434,7 +509,7 @@
             <h1><i class="fas fa-gas-pump"></i> فني تصليح طباخات و أفران غاز في الكويت</h1>
             <p>إصلاح فوري – أعطال السيفتي، تسريب غاز، مشاكل الاشتعال، صيانة الأفران، تنظيف وغسيل طباخات. نخدم جميع المناطق بسرعة واحترافية.</p>
             <div class="hero-buttons">
-                <button class="btn-call" onclick="makeCall('65012565')">
+                <button class="btn-call" onclick="makePhoneCall('65012565')">
                     <i class="fas fa-phone-volume"></i> اتصل الآن 65012565
                 </button>
                 <button class="btn-call btn-outline" onclick="openWhatsApp('65012565')">
@@ -530,7 +605,7 @@
         <i class="fas fa-tools" style="font-size: 2.5rem;"></i>
         <h3>مصلح طباخات محترف – تصليح أفران غاز</h3>
         <p>لا تتردد، أعطال الغاز خطيرة وتحتاج إلى فني فوري. اتصل الآن وسنرسل أفضل فريق تصليح طباخات في الكويت.</p>
-        <div class="big-phone" onclick="makeCall('65012565')">
+        <div class="big-phone" onclick="makePhoneCall('65012565')">
             <i class="fas fa-phone"></i> 65012565
         </div>
         <div style="margin-top: 10px;">
@@ -563,7 +638,7 @@
     <!-- footer + copyright -->
     <footer>
         <i class="fas fa-gas-pump"></i> <strong>فني تصليح طباخات وأفران غاز في الكويت</strong> – خدمة احترافية 24 ساعة (اتصل وسنرد فوراً)
-        <div class="footer-phone" onclick="makeCall('65012565')">
+        <div class="footer-phone" onclick="makePhoneCall('65012565')">
             <i class="fas fa-mobile-alt"></i> اتصل الآن: 65012565
         </div>
         <hr>
@@ -573,7 +648,7 @@
 
     <!-- floating fixed buttons -->
     <div class="floating-buttons">
-        <button class="float-btn float-phone" onclick="makeCall('65012565')">
+        <button class="float-btn float-phone" onclick="makePhoneCall('65012565')">
             <i class="fas fa-phone-alt"></i> اتصل
         </button>
         <button class="float-btn" onclick="openWhatsApp('65012565')">
@@ -582,43 +657,10 @@
     </div>
 
     <script>
-        // helper functions for call & whatsapp (direct call with conversion support / basic)
-        function makeCall(phoneNumber) {
-            let cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
-            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
-                if (cleanNumber.startsWith('965')) {
-                    cleanNumber = '+' + cleanNumber;
-                } else {
-                    cleanNumber = '+965' + cleanNumber;
-                }
-            }
-            const telUrl = 'tel:' + cleanNumber;
-            // optional: you can add google conversion event here if needed, but keep minimal for repair service
-            window.location.href = telUrl;
-            return false;
-        }
-
-        function openWhatsApp(phoneNumber) {
-            let cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
-            if (!cleanNumber.startsWith('965') && !cleanNumber.startsWith('+')) {
-                cleanNumber = '965' + cleanNumber;
-            }
-            if (!cleanNumber.startsWith('+')) {
-                cleanNumber = '+' + cleanNumber;
-            }
-            const waUrl = `https://wa.me/${cleanNumber.replace('+', '')}?text=السلام عليكم، أحتاج فني تصليح طباخات وأفران غاز في الكويت`;
-            window.open(waUrl, '_blank');
-            return false;
-        }
-
-        // expose global
-        window.makeCall = makeCall;
+        // Expose functions to global scope for onclick handlers
+        window.makePhoneCall = makePhoneCall;
+        window.trackWhatsAppClick = trackWhatsAppClick;
         window.openWhatsApp = openWhatsApp;
-        
-        // optional – make all manual phone click elements also work
-        document.querySelectorAll('[onclick*="makeCall"]').forEach(el => {
-            // already set by inline but ensures safety
-        });
     </script>
 </body>
 </html>
