@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>فني تصليح طباخات - أفران غاز | الكويت | 65012565</title>
+    <meta name="description" content="فني تصليح طباخات في الكويت – إصلاح طباخات غاز، أفران، أعطال السيفتي، تسريب غاز، تنظيف طباخات. خدمة سريعة في جميع المناطق. اتصل الآن 65012565">
+    <meta name="keywords" content="تصليح طباخات, تصليح طباخ غاز, صيانة طباخات الغاز, تنظيف طباخات, فني تصليح طباخات, مصلح طباخات, تصليح أفران غاز الكويت, تصليح سيفتي">
+    <meta name="location" content="Kuwait">
+    
+    <!-- Google Font & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #f5f7fc;
+            color: #1e2a3e;
+            line-height: 1.5;
+        }
+
+        /* utility */
+        .container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* top banner */
+        .top-banner {
+            background: #e63946;
+            color: white;
+            text-align: center;
+            padding: 12px 16px;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.3px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .top-banner i {
+            font-size: 1.2rem;
+        }
+        .top-banner span {
+            background: #ffd966;
+            color: #1e2a3e;
+            padding: 4px 14px;
+            border-radius: 40px;
+            font-size: 1.2rem;
+        }
+        @media (max-width:600px){
+            .top-banner{ font-size:0.85rem;}
+        }
+
+        /* navbar */
+        .navbar {
+            background: #0b2b40;
+            color: white;
+            padding: 0.8rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #F5A623, #FF8C42);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .logo span {
+            font-size: 0.7rem;
+            display: block;
+            color: #ffd966;
+            background: none;
+            -webkit-background-clip: unset;
+            background-clip: unset;
+        }
+        .phone-top {
+            background: #e63946;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 1.1rem;
+            border: none;
+        }
+        .phone-top:hover {
+            background: #c72a3a;
+            transform: scale(1.02);
+        }
+
+        /* hero */
+        .hero {
+            background: linear-gradient(107deg, #0f2c3d 0%, #1b4a62 100%);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 1.2rem;
+            font-weight: 800;
+        }
+        .hero h1 i {
+            color: #F5A623;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 1.8rem;
+            font-weight: 500;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-call {
+            background: #25D366;
+            border: none;
+            padding: 12px 32px;
+            border-radius: 60px;
+            font-weight: 800;
+            font-size: 1.2rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+            color: white;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+        }
+        .btn-call i {
+            font-size: 1.4rem;
+        }
+        .btn-call:hover {
+            transform: translateY(-3px);
+            filter: brightness(1.05);
+        }
+        .btn-outline {
+            background: #e63946;
+            box-shadow: 0 6px 14px rgba(230,57,70,0.3);
+        }
+
+        /* services cards */
+        .services {
+            padding: 4rem 1rem;
+            background: #fef9f0;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            font-size: 2rem;
+            font-weight: 800;
+            color: #0b2b40;
+            position: relative;
+        }
+        .section-title:after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #e63946;
+            margin: 12px auto 0;
+            border-radius: 4px;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background: white;
+            border-radius: 24px;
+            padding: 1.8rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: all 0.3s;
+            border-bottom: 4px solid #F5A623;
+            text-align: center;
+        }
+        .card i {
+            font-size: 2.8rem;
+            color: #e63946;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.8rem;
+            color: #0b2b40;
+        }
+        .card p {
+            color: #2c3e4e;
+        }
+
+        /* areas section */
+        .areas {
+            background: white;
+            padding: 4rem 1rem;
+        }
+        .badge-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            max-width: 1000px;
+            margin: 1.5rem auto 0;
+        }
+        .area-badge {
+            background: #eef2f5;
+            padding: 8px 22px;
+            border-radius: 60px;
+            font-weight: 700;
+            color: #0b2b40;
+            transition: 0.2s;
+            font-size: 0.95rem;
+            border: 1px solid #d4dee5;
+        }
+        .area-badge:hover {
+            background: #F5A623;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .all-kuwait {
+            background: #0b2b40;
+            color: #ffd966;
+            border: none;
+        }
+
+        /* faq section */
+        .faq-section {
+            background: #f1f5f9;
+            padding: 4rem 1rem;
+        }
+        .faq-grid {
+            display: grid;
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 2rem auto 0;
+        }
+        .faq-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            transition: 0.2s;
+            border-right: 5px solid #F5A623;
+        }
+        .faq-question {
+            font-weight: 800;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+            color: #1e2a3e;
+        }
+        .faq-question i {
+            color: #e63946;
+            font-size: 1.4rem;
+        }
+        .faq-answer {
+            color: #334155;
+            padding-right: 2rem;
+        }
+
+        /* CTA bottom strip */
+        .cta-bottom {
+            background: linear-gradient(120deg, #0b2b40, #1b4a62);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+            border-radius: 40px;
+            margin: 2rem auto;
+            max-width: 1100px;
+        }
+        .cta-bottom h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        .cta-bottom .big-phone {
+            font-size: 2rem;
+            font-weight: 900;
+            background: #ffd966;
+            display: inline-block;
+            padding: 8px 28px;
+            border-radius: 50px;
+            color: #0b2b40;
+            margin: 1rem 0;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .big-phone:hover {
+            transform: scale(1.03);
+            background: #ffcd4a;
+        }
+
+        /* tags row */
+        .tags-row {
+            background: #fff8ed;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .tags-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 1rem;
+        }
+        .keyword-tag {
+            background: white;
+            border: 1px solid #F5A623;
+            padding: 6px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: #1e2a3e;
+            transition: 0.1s;
+        }
+
+        /* floating buttons */
+        .floating-buttons {
+            position: fixed;
+            bottom: 2rem;
+            left: 1rem;
+            right: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 999;
+        }
+        .float-btn {
+            background: #25D366;
+            padding: 12px 20px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            color: white;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+            transition: 0.2s;
+        }
+        .float-phone {
+            background: #e63946;
+        }
+        .float-btn:hover {
+            transform: scale(1.05);
+        }
+        @media (max-width: 640px) {
+            .floating-buttons { bottom: 1rem; left: 0.5rem; }
+            .float-btn { padding: 8px 16px; font-size: 0.8rem; }
+        }
+
+        footer {
+            background: #0b2b40;
+            color: #bbd4e3;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.85rem;
+        }
+        footer .footer-phone {
+            font-size: 1.2rem;
+            font-weight: 800;
+            margin-top: 10px;
+            cursor: pointer;
+            color: #ffd966;
+        }
+        hr {
+            margin: 12px 0;
+            border-color: #1f5e7a;
+        }
+        button {
+            background: none;
+            border: none;
+        }
+        a {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- top urgent banner -->
+    <div class="top-banner">
+        <i class="fas fa-tools"></i>   تحتاج فني تصليح طباخات في الكويت؟  
+        <span>اتصل الآن مباشرة</span>  
+        <i class="fas fa-fire"></i> خدمة سريعة - تصليح طباخات وأفران غاز
+    </div>
+
+    <!-- navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            🔧 تصليح طباخات الكويت
+            <span>فني متخصص - أفران غاز - تنظيف</span>
+        </div>
+        <div class="phone-top" onclick="makeCall('65012565')">
+            <i class="fas fa-phone-alt"></i> 65012565
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="hero">
+        <div class="container">
+            <h1><i class="fas fa-gas-pump"></i> فني تصليح طباخات و أفران غاز في الكويت</h1>
+            <p>إصلاح فوري – أعطال السيفتي، تسريب غاز، مشاكل الاشتعال، صيانة الأفران، تنظيف وغسيل طباخات. نخدم جميع المناطق بسرعة واحترافية.</p>
+            <div class="hero-buttons">
+                <button class="btn-call" onclick="makeCall('65012565')">
+                    <i class="fas fa-phone-volume"></i> اتصل الآن 65012565
+                </button>
+                <button class="btn-call btn-outline" onclick="openWhatsApp('65012565')">
+                    <i class="fab fa-whatsapp"></i> واتساب مباشر
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- core services: what we repair -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">خدمات تصليح وصيانة الطباخات والأفران</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <i class="fas fa-plug"></i>
+                    <h3>أعطال السيفتي و الاشتعال</h3>
+                    <p>إصلاح صمامات الأمان، ضعف أو انقطاع الشرارة، عدم اشتغال العيون – تشخيص دقيق وقطع غيار أصلية.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-fire-extinguisher"></i>
+                    <h3>تسريب غاز و روائح</h3>
+                    <p>فحص شامل لأنابيب الغاز، صيانة التسريبات الخطيرة، تأمين الطباخات ضد المخاطر.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-thermometer-half"></i>
+                    <h3>مشاكل الفرن و الشواية</h3>
+                    <p>تصليح حرارة الفرن غير المنتظمة، أعطال التوزيع الحراري، شوايات لا تعمل – حلول سريعة.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-broom"></i>
+                    <h3>تنظيف و غسيل طباخات</h3>
+                    <p>إزالة الدهون الصعبة، تنظيف الشعلات والأفران، غسيل احترافي يطيل العمر الافتراضي.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-cogs"></i>
+                    <h3>صيانة شاملة دورية</h3>
+                    <p>فحص دوري للطباخات والأفران، تغيير قطع الغيار التالفة، ضمان كفاءة الأداء.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-clock"></i>
+                    <h3>خدمة عاجلة منزلية</h3>
+                    <p>فني يصلك anywhere في الكويت، إصلاح بنفس اليوم، سرعة في الاستجابة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- service areas full coverage -->
+    <section class="areas">
+        <div class="container">
+            <h2 class="section-title">مناطق الخدمة في الكويت</h2>
+            <p style="text-align:center; margin-bottom:1rem; font-weight:500;">نغطي جميع المحافظات والمناطق السكنية بسرعة استجابة عالية</p>
+            <div class="badge-container">
+                <span class="area-badge">حولي</span><span class="area-badge">السالمية</span><span class="area-badge">الرميثية</span>
+                <span class="area-badge">سلوى</span><span class="area-badge">الفروانية</span><span class="area-badge">خيطان</span>
+                <span class="area-badge">الجهراء</span><span class="area-badge">الفحيحيل</span><span class="area-badge">الأحمدي</span>
+                <span class="area-badge">مبارك الكبير</span><span class="area-badge">العاصمة</span><span class="area-badge all-kuwait">✓ جميع مناطق الكويت</span>
+            </div>
+            <div style="text-align:center; margin-top: 30px;">
+                <i class="fas fa-map-marker-alt" style="color:#e63946;"></i> <strong>نصل إلى منزلك أينما كنت في الكويت – حولي، الفروانية، الجهراء، الأحمدي وضواحيها</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ section to help client decide -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">أسئلة شائعة (لمسات سريعة)</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question"><i class="fas fa-question-circle"></i> هل توفرون تصليح طباخات غاز في الكويت؟</div>
+                    <div class="faq-answer">نعم، نوفر خدمة تصليح طباخات غاز وصيانة أفران وتنظيف طباخات في جميع مناطق الكويت بسرعة فائقة. فنيون ذو خبرة متخصصة.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><i class="fas fa-bolt"></i> ما أشهر الأعطال التي يتم التعامل معها؟</div>
+                    <div class="faq-answer">أعطال السيفتي، ضعف أو توقف الاشتعال، مشاكل العيون، تسريب الغاز، أعطال الفرن، والحاجة إلى تنظيف وغسيل الطباخات. نصلح جميع الموديلات.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><i class="fas fa-headset"></i> هل يمكن التواصل المباشر بسرعة؟</div>
+                    <div class="faq-answer">نعم، الصفحة مهيأة للاتصال المباشر من الهاتف عبر زر الاتصال العائم ورابط الاتصال الواضح في أكثر من مكان. اضغط زر "اتصل الآن" وستتحدث مع الفني فوراً.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question"><i class="fas fa-wrench"></i> كم تكلفة الكشف أو التصليح؟</div>
+                    <div class="faq-answer">نقدم أسعاراً تنافسية مع معاينة مجانية عند إجراء التصليح. اتصل بنا لتحصل على تقييم مبدئي مجاني.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- strong cta + phone block -->
+    <div class="cta-bottom">
+        <i class="fas fa-tools" style="font-size: 2.5rem;"></i>
+        <h3>مصلح طباخات محترف – تصليح أفران غاز</h3>
+        <p>لا تتردد، أعطال الغاز خطيرة وتحتاج إلى فني فوري. اتصل الآن وسنرسل أفضل فريق تصليح طباخات في الكويت.</p>
+        <div class="big-phone" onclick="makeCall('65012565')">
+            <i class="fas fa-phone"></i> 65012565
+        </div>
+        <div style="margin-top: 10px;">
+            <button class="btn-call" style="background:#25D366; margin-top:10px;" onclick="openWhatsApp('65012565')">
+                <i class="fab fa-whatsapp"></i> تواصل عبر واتساب
+            </button>
+        </div>
+    </div>
+
+    <!-- keywords & semantic tags for google ads relevance -->
+    <div class="tags-row">
+        <h3 style="color:#0b2b40;">🔍 كلمات بحث مرتبطة بالخدمة – تصليح طباخات بالكويت</h3>
+        <div class="tags-flex">
+            <span class="keyword-tag">تصليح طباخات</span>
+            <span class="keyword-tag">تصليح طباخ غاز</span>
+            <span class="keyword-tag">صيانة طباخات الغاز</span>
+            <span class="keyword-tag">تنظيف طباخات</span>
+            <span class="keyword-tag">صيانة طباخات</span>
+            <span class="keyword-tag">تصليح طباخات حولي</span>
+            <span class="keyword-tag">مصلح طباخات</span>
+            <span class="keyword-tag">فني طباخات</span>
+            <span class="keyword-tag">فني تصليح طباخات</span>
+            <span class="keyword-tag">غسيل طباخات</span>
+            <span class="keyword-tag">تصليح سيفتي</span>
+            <span class="keyword-tag">تصليح أفران غاز الكويت</span>
+        </div>
+        <p style="margin-top: 1.5rem; max-width: 800px; margin-inline: auto; font-size: 0.9rem;">إذا كنت تبحث عن تصليح طباخات أو تصليح طباخ غاز أو صيانة طباخات الغاز أو تنظيف طباخات أو فني تصليح طباخات في الكويت، فهذه الصفحة مخصصة لتسهيل الوصول إلى خدمة سريعة عبر الاتصال المباشر على 65012565.</p>
+    </div>
+
+    <!-- footer + copyright -->
+    <footer>
+        <i class="fas fa-gas-pump"></i> <strong>فني تصليح طباخات وأفران غاز في الكويت</strong> – خدمة احترافية 24 ساعة (اتصل وسنرد فوراً)
+        <div class="footer-phone" onclick="makeCall('65012565')">
+            <i class="fas fa-mobile-alt"></i> اتصل الآن: 65012565
+        </div>
+        <hr>
+        <p>جميع مناطق الكويت: حولي، السالمية، الرميثية، سلوى، الفروانية، خيطان، الجهراء، الفحيحيل، الأحمدي، مبارك الكبير، العاصمة</p>
+        <p>© جميع الحقوق محفوظة - تصليح طباخات وأفران غاز الكويت | الهاتف: 65012565</p>
+    </footer>
+
+    <!-- floating fixed buttons -->
+    <div class="floating-buttons">
+        <button class="float-btn float-phone" onclick="makeCall('65012565')">
+            <i class="fas fa-phone-alt"></i> اتصل
+        </button>
+        <button class="float-btn" onclick="openWhatsApp('65012565')">
+            <i class="fab fa-whatsapp"></i> واتساب
+        </button>
+    </div>
+
+    <script>
+        // helper functions for call & whatsapp (direct call with conversion support / basic)
+        function makeCall(phoneNumber) {
+            let cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+            if (!cleanNumber.startsWith('+') && !cleanNumber.startsWith('00')) {
+                if (cleanNumber.startsWith('965')) {
+                    cleanNumber = '+' + cleanNumber;
+                } else {
+                    cleanNumber = '+965' + cleanNumber;
+                }
+            }
+            const telUrl = 'tel:' + cleanNumber;
+            // optional: you can add google conversion event here if needed, but keep minimal for repair service
+            window.location.href = telUrl;
+            return false;
+        }
+
+        function openWhatsApp(phoneNumber) {
+            let cleanNumber = String(phoneNumber).replace(/[\s\-]/g, '');
+            if (!cleanNumber.startsWith('965') && !cleanNumber.startsWith('+')) {
+                cleanNumber = '965' + cleanNumber;
+            }
+            if (!cleanNumber.startsWith('+')) {
+                cleanNumber = '+' + cleanNumber;
+            }
+            const waUrl = `https://wa.me/${cleanNumber.replace('+', '')}?text=السلام عليكم، أحتاج فني تصليح طباخات وأفران غاز في الكويت`;
+            window.open(waUrl, '_blank');
+            return false;
+        }
+
+        // expose global
+        window.makeCall = makeCall;
+        window.openWhatsApp = openWhatsApp;
+        
+        // optional – make all manual phone click elements also work
+        document.querySelectorAll('[onclick*="makeCall"]').forEach(el => {
+            // already set by inline but ensures safety
+        });
+    </script>
+</body>
+</html>
